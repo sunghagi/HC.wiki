@@ -1,17 +1,17 @@
 Welcome to the HC wiki!
 
-@@@@@ 사전 PKG 설치, DNS설정 @@@@@
-yum install zlib zlib-devel
-yum install openssl openssl-devel
-yum install unixODBC unixODBC-devel
-# pip,  파이선 패키지 다운로드를 위해 dns 설정필요
-#
+# 사전 PKG 설치, DNS설정
+   yum install zlib zlib-devel
+   yum install openssl openssl-devel
+   yum install unixODBC unixODBC-devel
+
+## pip,  파이선 패키지 다운로드를 위해 dns 설정필요
 [vicomp_@vic:/nas/HC/PYTHON2.7]$ vi /etc/resolv.conf
 nameserver 168.126.63.1
 :wq
 
-@@@@@ python install @@@@@
-# www.python.org에서 2.7 최신버전 다운
+# python install
+## www.python.org에서 2.7 최신버전 다운
 [vicomp_@vic:/nas/HC/tmp]$ wget https://www.python.org/ftp/python/2.7.13/Python-2.7.13.tgz
 --2017-06-14 16:43:51--  https://www.python.org/ftp/python/2.7.13/Python-2.7.13.tgz
 Resolving www.python.org... 151.101.72.223, 2a04:4e42:11::223

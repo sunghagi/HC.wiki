@@ -6,12 +6,13 @@ Welcome to the HC wiki!
     yum install unixODBC unixODBC-devel  
 
 ### pip, 파이선 패키지 다운로드를 위해 dns 설정필요
-    [vicomp_@vic:/nas/HC/PYTHON2.7]$ vi /etc/resolv.conf
-    nameserver 168.126.63.1
+<pre><code>[vicomp_@vic:/nas/HC/PYTHON2.7]$ <b>vi /etc/resolv.conf</b>
+nameserver 168.126.63.1
+</code></pre>
 
 ### python install
 www.python.org 에서 2.7 최신버전 다운
-<pre><code>[vicomp_@vic:/nas/HC/tmp]$ wget https://www.python.org/ftp/python/2.7.13/Python-2.7.13.tgz
+<pre><code>[vicomp_@vic:/nas/HC/tmp]$ <b>wget https://www.python.org/ftp/python/2.7.13/Python-2.7.13.tgz</b>
 --2017-06-14 16:43:51--  https://www.python.org/ftp/python/2.7.13/Python-2.7.13.tgz
 Resolving www.python.org... 151.101.72.223, 2a04:4e42:11::223
 Connecting to www.python.org|151.101.72.223|:443... connected.
@@ -24,19 +25,19 @@ Saving to: \`Python-2.7.13.tgz\'
 2017-06-14 16:43:56 (6.46 MB/s) - `Python-2.7.13.tgz' saved [17076672/17076672]</code></pre>
 
 파이썬 Source Compile & Install
-<pre><code>[vicomp_@vic:/nas/HC/tmp]$ tar xvfpz Python-2.7.13.tgz
-[vicomp_@vic:/nas/HC/tmp]$ cd Python-2.7.13
-[vicomp_@vic:/nas/HC/tmp]$ configure --prefix=/nas/HC/PYTHON2.7.13
-[vicomp_@vic:/nas/HC/tmp]$ make install
-[vicomp_@vic:/nas/HC/tmp]$ ln -s /nas/HC/PYTHON2.7.13 /nas/HC/PYTHON2.7</code></pre>
+<pre><code>[vicomp_@vic:/nas/HC/tmp]$ <b>tar xvfpz Python-2.7.13.tgz</b>
+[vicomp_@vic:/nas/HC/tmp]$ <b>cd Python-2.7.13</b>
+[vicomp_@vic:/nas/HC/tmp/Python-2.7.13]$ <b>configure --prefix=/nas/HC/PYTHON2.7.13</b>
+[vicomp_@vic:/nas/HC/tmp/Python-2.7.13]$ <b>make install</b>
+[vicomp_@vic:/nas/HC/tmp/Python-2.7.13]$ <b>ln -s /nas/HC/PYTHON2.7.13 /nas/HC/PYTHON2.7</b></code></pre>
 
 ### pip 설치
 pip : 파이선 패키지 관리지
 RHEL ==> yum, Python ==> pip
 
 1. pip 설치에 필요한 get-pip.py 다운로드
-<pre><code>[vicomp_@vic:/nas/HC/PYTHON2.7]$ cd bin
-[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ wget https://bootstrap.pypa.io/get-pip.py
+<pre><code>[vicomp_@vic:/nas/HC/PYTHON2.7]$ <b>cd bin</b>
+[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ <b>wget https://bootstrap.pypa.io/get-pip.py</b>
 --2017-06-14 15:23:15--  https://bootstrap.pypa.io/get-pip.py
 Resolving bootstrap.pypa.io... 151.101.72.175
 Connecting to bootstrap.pypa.io|151.101.72.175|:443... connected.
@@ -48,7 +49,7 @@ Saving to: 'get-pip.py'
 
 2017-06-14 15:23:15 (4.50 MB/s) - 'get-pip.py' saved [1595408/1595408]
 
-[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ ls
+[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ <b>ls</b>
 2to3*       idle*   python@         python2@         python2.7*         smtpd.py*
 get-pip.py  pydoc*  python-config@  python2-config@  python2.7-config*
 </code></pre>
@@ -56,7 +57,7 @@ get-pip.py  pydoc*  python-config@  python2-config@  python2.7-config*
 2. get-pip.py 를 이용하여 pip 설치
 >실행 시 에러가 발생한다면 사전패키지가 설치되어 있는지 확인
 >없으면 설치 후 파이선 재설치 필요함
-```[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ ./python get-pip.py 
+<pre><code>[vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ <b>./python get-pip.py</b>
 Collecting pip
   Downloading pip-9.0.1-py2.py3-none-any.whl (1.3MB)
     100% |################################| 1.3MB 706kB/s 
@@ -70,7 +71,7 @@ Installing collected packages: pip, setuptools, wheel
 Successfully installed pip-9.0.1 setuptools-36.0.1 wheel-0.29.0
 [vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ ls pip
 pip*
-```
+</code></pre>
 
 ### python 패키지 설치
 >pip 사용법 : pip install '패키지명', pip uninstall '패키지명'

@@ -3,7 +3,21 @@ Welcome to the HC wiki!
 ### 사전 PKG 설치, DNS설정
     yum install zlib zlib-devel
     yum install openssl openssl-devel
-    yum install unixODBC unixODBC-devel  
+    yum install unixODBC unixODBC-devel
+    yum install mysql-connector-odbc
+
+### ODBC DSN 설정
+<pre><code>[vicomp_@vic:~]$ sudo vi /etc/odbc.ini
+[mysql]
+Driver = /usr/lib64/libmyodbc5a.so
+Description = ODBC for MySQL
+Server = localhost
+Socket = /var/lib/mysql/mysql.sock
+User = vic-user
+Password = my-user1
+Port = 3306
+Database = VIC
+</code></pre>
 
 ### pip, 파이선 패키지 다운로드를 위해 dns 설정필요
 <pre><code>[vicomp_@vic:/nas/HC/PYTHON2.7]$ <b>vi /etc/resolv.conf</b>

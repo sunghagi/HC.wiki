@@ -7,6 +7,17 @@ Welcome to the HC wiki!
     yum install mysql-connector-odbc
 
 ### ODBC DSN 설정
+<pre><code>[vicsps1_@root:/nas/HC]$ odbcinst -j
+unixODBC 2.3.2
+DRIVERS............: /usr/local/etc/odbcinst.ini
+SYSTEM DATA SOURCES: /usr/local/etc/odbc.ini
+FILE DATA SOURCES..: /usr/local/etc/ODBCDataSources
+USER DATA SOURCES..: /root/.odbc.ini
+SQLULEN Size.......: 8
+SQLLEN Size........: 8
+SQLSETPOSIROW Size.: 8
+</code></pre>
+
 <pre><code>[vicomp_@vic:~]$ sudo vi /etc/odbc.ini
 [mysql]
 Driver = /usr/lib64/libmyodbc5a.so

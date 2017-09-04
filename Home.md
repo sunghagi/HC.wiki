@@ -100,7 +100,7 @@ pip*
 
 ### python 패키지 설치
 >pip 사용법 : pip install '패키지명', pip uninstall '패키지명'
->점검툴에 필요한 패키지 : psutil, pyodbc, python-daemon
+>점검툴에 필요한 패키지 : psutil, pyodbc, python-daemon, xlsxwriter
 ```
 [vicomp_@vic:/nas/HC/PYTHON2.7/bin]$ ./pip install pyodbc
 Collecting pyodbc
@@ -135,4 +135,11 @@ Collecting lockfile>=0.10 (from python-daemon)
 Requirement already satisfied: setuptools in /nas/HC/PYTHON2.7.13/lib/python2.7/site-packages (from python-daemon)
 Installing collected packages: docutils, lockfile, python-daemon
 Successfully installed docutils-0.13.1 lockfile-0.12.2 python-daemon-2.1.2
+
+D:\HC\PYTHON2.7\Scripts>pip install xlsxwriter
+Collecting xlsxwriter
+  Downloading XlsxWriter-0.9.8-py2.py3-none-any.whl (137kB)
+    100% |################################| 143kB 839kB/s
+Installing collected packages: xlsxwriter
+Successfully installed xlsxwriter-0.9.8
 ```
